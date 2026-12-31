@@ -1,6 +1,6 @@
 {
     "title": "$:/plugins/kookma/trashbin",
-    "version": "1.3.6",
+    "version": "1.3.7",
     "stability": "STABILITY_2_STABLE",
     "name": "Trashbin",
     "description": "A trashbin mechanism for Tiddlywiki",
@@ -12,5 +12,5 @@
     "dependents": "",
     "plugin-type": "plugin",
     "core-version": ">= 5.1.22",
-    "packaged-by": "Gatha on 7th July 2025, 18:23:06"
+    "packaged-by": "Gatha on 31st December 2026, 21:34:34"
 }
