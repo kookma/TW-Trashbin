@@ -4,7 +4,7 @@ dependents:
 description: A trashbin mechanism for Tiddlywiki
 list: readme license history
 name: Trashbin
-packaged-by: Gatha on 31st December 2026, 22:00:58
+packaged-by: Gatha on 31st December 2026, 22:08:49
 plugin-type: plugin
 source: https://github.com/kookma/TW-Trashbin
 stability: STABILITY_2_STABLE
